@@ -67,6 +67,10 @@ if (isset($_POST['submit'])) {
 
 ?>
 
+<?php
+echo "Hello, I am learning PHP!";
+?>
+
 <!DOCTYPE html>
 <html>
 
